@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "concepts": [
+    {
+      "id": "problem.root_cause",
+      "terms": ["根因分析", "原因定位", "问题定位", "误差来源", "影响因素分析", "root cause analysis", "root cause", "cause investigation"]
+    },
+    {
+      "id": "workflow.issue_closure",
+      "terms": ["异常闭环", "问题闭环", "改进并复测", "纠正措施", "跟踪整改", "issue closure", "corrective action", "retest"]
+    },
+    {
+      "id": "method.failure_analysis",
+      "terms": ["失效分析", "故障分析", "缺陷分析", "失效模式", "failure analysis", "failure investigation", "defect analysis"]
+    },
+    {
+      "id": "method.risk_analysis",
+      "terms": ["风险分析", "风险识别", "潜在失效", "fmea", "risk analysis", "risk identification", "failure mode and effects analysis"]
+    },
+    {
+      "id": "workflow.validation",
+      "terms": ["测试验证", "性能验证", "方案验证", "验证计划", "测试方案", "复测", "validation", "verification", "validation plan", "test plan"]
+    },
+    {
+      "id": "method.experiment_design",
+      "terms": ["实验设计", "试验设计", "对照实验", "参数设计", "doe", "design of experiments", "experimental design", "controlled experiment"]
+    },
+    {
+      "id": "method.statistical_analysis",
+      "terms": ["统计分析", "描述统计", "对比分析", "趋势分析", "数据规律", "statistical analysis", "descriptive statistics", "comparative analysis", "trend analysis"]
+    },
+    {
+      "id": "workflow.data_processing",
+      "terms": ["数据处理", "数据清洗", "数据整理", "数据分析", "结果汇总", "data processing", "data cleaning", "data analysis", "data preparation"]
+    },
+    {
+      "id": "tool.computational_workflow",
+      "terms": ["python", "matlab", "r语言", "脚本", "编程", "自动化分析", "计算流程", "scripting", "programming", "analysis automation", "computational workflow"]
+    },
+    {
+      "id": "workflow.automation",
+      "terms": ["流程自动化", "自动化处理", "自动化测试", "批处理", "automation", "workflow automation", "test automation", "batch processing"]
+    },
+    {
+      "id": "workflow.design_review",
+      "terms": ["方案评审", "设计评审", "技术评审", "评审意见", "review meeting", "design review", "technical review", "review comments"]
+    },
+    {
+      "id": "workflow.requirements",
+      "terms": ["需求分析", "需求拆解", "需求澄清", "验收要求", "requirements analysis", "requirements decomposition", "requirements clarification", "acceptance criteria"]
+    },
+    {
+      "id": "workflow.optimization",
+      "terms": ["参数优化", "方案优化", "性能优化", "流程优化", "迭代改进", "optimization", "performance improvement", "process improvement", "iteration"]
+    },
+    {
+      "id": "collaboration.stakeholder",
+      "terms": ["跨部门协作", "利益相关方", "需求对齐", "协调推进", "cross-functional collaboration", "stakeholder management", "stakeholder alignment", "coordination"]
+    },
+    {
+      "id": "delivery.documentation",
+      "terms": ["测试报告", "分析报告", "技术文档", "交付文档", "结论输出", "test report", "analysis report", "technical documentation", "deliverable"]
+    },
+    {
+      "id": "delivery.project_execution",
+      "terms": ["项目推进", "进度跟踪", "里程碑", "任务分解", "项目交付", "project execution", "progress tracking", "milestone", "project delivery"]
+    }
+  ]
+}

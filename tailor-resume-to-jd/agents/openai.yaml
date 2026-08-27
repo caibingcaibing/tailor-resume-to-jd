@@ -1,0 +1,4 @@
+interface:
+  display_name: "JD 深度解读与简历改写"
+  short_description: "维护真实证据画像，生成岗位任务映射简历与 ATS HTML"
+  default_prompt: "请使用 $tailor-resume-to-jd 完整分析 JD 和简历，基于已验证证据生成岗位任务映射版简历，并导出 ATS 友好的 HTML。"

@@ -1,0 +1,16 @@
+{
+  "contacts": [
+    {
+      "label": "电话",
+      "value": ""
+    },
+    {
+      "label": "邮箱",
+      "value": ""
+    },
+    {
+      "label": "所在地",
+      "value": ""
+    }
+  ]
+}
